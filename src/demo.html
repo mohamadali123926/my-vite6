@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>array reduce</h2>
+    <h3>returns a single value</h3>
+
+    <p id="demo"></p>
+
+    <script>
+        const numbers = [15,2,1,4];
+        document.getElementById('demo').innerHTML = numbers.reduce(getSum,0);
+        function getSum(total,numbers){
+        return total + numbers;
+        }
+    </script>
+</body>
+</html>
